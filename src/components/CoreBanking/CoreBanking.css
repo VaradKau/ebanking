@@ -1,0 +1,170 @@
+.core-banking{
+  position:relative;
+  background:#020b12;
+  overflow:hidden;
+  padding:140px 0;
+}
+
+.core-grid{
+  display:grid;
+  grid-template-columns:45% 55%;
+  align-items:center;
+  gap:40px;
+}
+
+.core-left{
+  position:relative;
+  z-index:2;
+}
+
+.core-left h2{
+  font-size:clamp(48px,4vw,72px);
+  line-height:1.05;
+  font-weight:500;
+  max-width:520px;
+  justify-self: center;
+}
+
+.core-left p{
+  margin-top:24px;
+  max-width:380px;
+  color:#9fb0bf;
+  line-height:1.6;
+  justify-self: center;
+}
+
+.core-left .primary-btn{
+  margin-top:40px;
+}
+
+.learn-link{
+  display:block;
+  margin-top:24px;
+  color:#11a3ff;
+  text-decoration:none;
+  font-size:13px;
+  letter-spacing:.5px;
+}
+
+.core-right{
+  position:relative;
+  display:flex;
+  justify-content:flex-end;
+}
+
+.dashboard-image{
+  width:100%;
+  max-width:720px;
+  border-radius:12px;
+  position:relative;
+  z-index:2;
+}
+
+.dashboard-glow{
+  position:absolute;
+  width:600px;
+  height:600px;
+
+  right:-80px;
+  top:-100px;
+
+  background:
+  radial-gradient(
+    circle,
+    rgba(0,90,255,.35),
+    transparent 70%
+  );
+
+  filter:blur(60px);
+
+  z-index:1;
+}
+
+.dashboard-frame{
+  position:absolute;
+
+  width:105%;
+  height:24px;
+
+  border:1px solid #0078ff;
+
+  border-radius:10px;
+
+  bottom:-12px;
+  left:-5%;
+
+  z-index:0;
+}
+
+.cb7-watermark{
+  position:absolute;
+
+  top:50%;
+  left:50%;
+
+  transform:
+  translate(-50%,-50%);
+
+  font-size:520px;
+
+  font-weight:600;
+
+  color:transparent;
+
+  -webkit-text-stroke:
+  1px rgba(0,120,255,.08);
+
+  z-index:0;
+
+  user-select:none;
+  pointer-events:none;
+}
+
+@media (max-width:1024px){
+
+  .core-grid{
+    grid-template-columns:1fr;
+  }
+
+  .core-left{
+    text-align:center;
+  }
+
+  .core-left h2,
+  .core-left p{
+    margin-left:auto;
+    margin-right:auto;
+  }
+
+  .core-right{
+    justify-content:center;
+    margin-top:60px;
+  }
+
+  .dashboard-frame{
+    display:none;
+  }
+
+  .cb7-watermark{
+    font-size:300px;
+  }
+}
+
+@media (max-width:768px){
+
+  .core-banking{
+    padding:100px 0;
+  }
+
+  .core-left h2{
+    font-size:42px;
+  }
+
+  .dashboard-image{
+    max-width:100%;
+  }
+
+  .cb7-watermark{
+    font-size:180px;
+  }
+}

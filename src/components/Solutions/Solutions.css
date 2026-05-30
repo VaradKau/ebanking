@@ -1,0 +1,45 @@
+.solutions{
+  background:#010b14;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+.solutions-grid{
+  display:grid;
+  grid-template-columns:35% 65%;
+  gap:80px;
+}
+
+.solutions-left h2{
+  font-size:42px;
+  line-height:1.1;
+}
+
+.solutions-left button{
+  margin-top:40px;
+}
+
+.solutions-right{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:35px;
+}
+
+.solution-card{
+    max-width: 360px;
+}
+.solution-card h3{
+  font-size:28px;
+  margin-bottom:15px;
+}
+
+.solution-card p{
+  color:#9fb1c4;
+  line-height:1.7;
+  margin-bottom:25px;
+}
+
+.solution-card a{
+  color:#0a6bff;
+  text-decoration:none;
+}

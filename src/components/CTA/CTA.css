@@ -1,0 +1,26 @@
+.cta{
+  background:#010b14;
+}
+
+.cta-box{
+  padding:80px;
+  border-radius:30px;
+  border:1px solid rgba(255,255,255,.08);
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.cta h2{
+  font-size:58px;
+}
+
+.cta p{
+  margin-top:20px;
+  color:#9ab0c4;
+}
+
+.cta-buttons{
+  display:flex;
+  gap:20px;
+}

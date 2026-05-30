@@ -1,0 +1,26 @@
+.insights{
+  background:#010b14;
+}
+
+.insights-grid{
+  display:grid;
+  grid-template-columns:35% 65%;
+  gap:60px;
+}
+
+.cards{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:25px;
+}
+
+.insight-card{
+  background:#07131f;
+  padding:30px;
+  border-radius:20px;
+}
+
+.insight-card h3{
+  margin:20px 0;
+  font-size:28px;
+}

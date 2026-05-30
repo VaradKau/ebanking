@@ -1,0 +1,29 @@
+.digital{
+  background:#edf1f5;
+  color:#111;
+}
+
+.digital-top,
+.digital-bottom{
+  display:grid;
+  grid-template-columns:1fr 1fr 1fr;
+  align-items:center;
+  gap:60px;
+}
+
+.digital h2{
+  font-size:58px;
+}
+
+.phone{
+  width:300px;
+  margin:auto;
+}
+
+.digital ul{
+  margin-top:20px;
+}
+
+.digital li{
+  margin-bottom:15px;
+}

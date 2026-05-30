@@ -1,0 +1,33 @@
+@import "./variables.css";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html,
+body,
+#root{
+  width:100%;
+  min-height:100vh;
+  overflow-x:hidden;
+}
+
+body{
+  background:#000d16;
+  font-family:'Inter',sans-serif;
+  color:white;
+}
+
+.container{
+  width:100%;
+  max-width:1280px;
+  margin:0 auto;
+  padding:0 24px;
+}
+
+section{
+  padding:120px 0;
+}
